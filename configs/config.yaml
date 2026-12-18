@@ -1,0 +1,3 @@
+num_identities: 20
+images_per_identity: 30
+blur_types: ["motion", "gaussian", "low_light"]
